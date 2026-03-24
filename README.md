@@ -1,4 +1,4 @@
-# FastAPI Auth Orders API
+# FastAPI Order Service API
 
 
 A RESTful API built with FastAPI that provides authentication using JWT (access and refresh tokens) and order management endpoints.
